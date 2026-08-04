@@ -1,0 +1,52 @@
+body{
+    background:#f4f7fc;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.navbar{
+    background:linear-gradient(90deg,#0d6efd,#6610f2)!important;
+}
+
+.navbar-brand{
+    font-size:26px;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white!important;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#ffd43b!important;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+.btn{
+    border-radius:10px;
+}
+
+.table{
+    border-radius:10px;
+    overflow:hidden;
+}
+
+footer{
+    margin-top:80px;
+}
+
+.dashboard-card h1{
+    font-size:40px;
+    font-weight:bold;
+}
